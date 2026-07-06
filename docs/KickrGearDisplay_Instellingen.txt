@@ -1,0 +1,42 @@
+KickrGearDisplay v1.1 - Werkende configuratie
+
+Hardware
+
+-   LilyGO T-Display S3 V1.2
+-   ESP32-S3R8
+-   1.9 inch display
+-   Wahoo KICKR BIKE V1
+
+Arduino IDE
+
+-   Arduino IDE 2.3.x
+-   ESP32 by Espressif 2.0.17
+
+Tools instellingen
+
+-   Board: ESP32S3 Dev Module
+-   USB CDC On Boot: Disabled
+-   CPU Frequency: 240 MHz (WiFi)
+-   Core Debug Level: None
+-   USB Firmware MSC On Boot: Disabled
+-   USB DFU On Boot: Disabled
+-   Erase All Flash Before Sketch Upload: Disabled
+-   Events Run On: Core 1
+-   Flash Mode: QIO 80 MHz
+-   Flash Size: 16 MB (128 Mb)
+-   Arduino Runs On: Core 1
+-   USB Mode: Hardware CDC and JTAG
+-   Partition Scheme: 16M Flash (3 MB APP / 9.9 MB FATFS)
+-   PSRAM: OPI PSRAM
+-   Upload Mode: UART0 / Hardware CDC
+-   Upload Speed: 115200
+
+TFT_eSPI
+
+User_Setup_Select.h: - User_Setup.h uitgeschakeld -
+Setup206_LilyGo_T_Display_S3.h ingeschakeld
+
+Upload
+
+Normaal uploaden werkt. Alleen indien nodig: - BOOT indrukken tijdens
+upload.

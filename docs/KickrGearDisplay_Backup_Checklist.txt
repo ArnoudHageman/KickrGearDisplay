@@ -1,0 +1,12 @@
+Backup checklist
+
+Bewaar:
+
+1.  Complete Arduino projectmap
+2.  ZIP van het project
+3.  Dit instellingenbestand
+4.  Bluetooth instellingenbestand
+5.  TFT_eSPI/User_Setup_Select.h
+
+Aanbevolen opslag: - OneDrive - USB-stick - GitHub repository (privé of
+openbaar)

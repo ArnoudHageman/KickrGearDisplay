@@ -1,0 +1,20 @@
+Bluetooth instellingen
+
+Wahoo
+
+-   Model: KICKR BIKE V1
+-   Bluetooth naam: KICKR BIKE 2C6B
+
+Gear Service UUID
+
+A026EE0D-0A7D-4AB3-97FA-F1500F9FEB8B
+
+Doel van het display
+
+-   Zwarte achtergrond
+-   Witte cijfers
+-   Links: voorblad
+-   Rechts: achterblad
+-   Geen power
+-   Geen cadans
+-   Geen labels
